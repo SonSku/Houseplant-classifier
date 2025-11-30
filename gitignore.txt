@@ -1,0 +1,19 @@
+# Ignore large model files
+*.keras
+*.h5
+
+# Ignore dataset
+house_plant_species/
+dataset/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+
+# System files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+tensorflow
+pillow
+numpy
+tkinterdnd2
+pygame
+scikit-learn
+matplotlib
