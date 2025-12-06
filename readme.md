@@ -33,7 +33,7 @@ houseplant-classifier
 
 ### Clone repository
 ```bash
-git clone https://github.com/<twoje-repo>/houseplant-classifier.git
+git clone https://github.com/SonSku/houseplant-classifier.git
 cd houseplant-classifier
 ```
 
@@ -67,7 +67,7 @@ celebration.mp3
 ```
 in the root folder of the repo.
 
-You may use any **CC0 / free for commercial use** audio.
+You may use any CC0 / free for commercial use audio.
 
 ---
 
